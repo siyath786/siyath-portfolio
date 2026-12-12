@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en" class="is-loading">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>
+      SAYED – SEO Analyst, Digital Marketer &amp; Frontend Developer
+    </title>
+    <meta
+      name="description"
+      content="Portfolio of S. Sayed Maheen – SEO Analyst, Digital Marketer and Frontend Developer from Kanyakumari, Tamil Nadu."
+    />
+    <meta name="theme-color" content="#070304" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070304'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23ff3347' font-family='Impact,sans-serif'%3ES%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      rel="preload"
+      href="fonts/anton-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="img/hero.webp" as="image" fetchpriority="high" />
+    <link rel="stylesheet" href="css/loader.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="loader" aria-hidden="true">
+      <div class="lscene">
+        <div class="floor"></div>
+        <div class="stage3d" id="lstage">
+          <!-- layer 1 · disc + progress ring -->
+          <svg class="layer l-ring" viewBox="0 0 300 300">
+            <defs>
+              <radialGradient id="ldisc" cx="38%" cy="30%" r="80%">
+                <stop offset="0" stop-color="#ff2020"/><stop offset=".55" stop-color="#d40000"/><stop offset="1" stop-color="#400000"/>
+              </radialGradient>
+              <linearGradient id="lring" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ff0000"/><stop offset="1" stop-color="#ff0000"/>
+              </linearGradient>
+            </defs>
+            <circle cx="150" cy="150" r="140" fill="none" stroke="#2a0000" stroke-width="9"/>
+            <circle id="lprog" cx="150" cy="150" r="140" fill="none" stroke="url(#lring)" stroke-width="9" stroke-linecap="round" transform="rotate(-90 150 150)"/>
+            <circle cx="150" cy="150" r="126" fill="url(#ldisc)"/>
+            <circle cx="150" cy="150" r="126" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="2"/>
+          </svg>
+          <!-- layer 2 · face -->
+          <svg class="layer l-face" viewBox="0 0 300 300">
+            <defs>
+              <linearGradient id="lskin" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#ffe0bd"/><stop offset=".65" stop-color="#ffc794"/><stop offset="1" stop-color="#ec9f6c"/>
+              </linearGradient>
+              <clipPath id="leL"><ellipse cx="124" cy="158" rx="15" ry="13"/></clipPath>
+              <clipPath id="leR"><ellipse cx="176" cy="158" rx="15" ry="13"/></clipPath>
+              <clipPath id="lensL"><rect x="102" y="144" width="44" height="28" rx="9"/></clipPath><clipPath id="lensR"><rect x="154" y="144" width="44" height="28" rx="9"/></clipPath>
+              <clipPath id="ldiscClip"><circle cx="150" cy="150" r="126"/></clipPath>
+            </defs>
+            <g clip-path="url(#ldiscClip)">
+              <rect x="86" y="118" width="14" height="120" fill="#4a2410"/>
+              <circle cx="90" cy="160" r="15" fill="#eca97a"/>
+              <circle cx="210" cy="160" r="15" fill="#d99567"/>
+              <rect x="94" y="116" width="112" height="130" rx="4" fill="url(#lskin)"/>
+              <rect x="94" y="116" width="112" height="130" rx="4" fill="none" stroke="rgba(60,20,0,.35)" stroke-width="1.5"/>
+            </g>
+            <!-- eyes -->
+            <g class="blink" style="transform-origin:124px 158px"><ellipse cx="124" cy="158" rx="15" ry="13" fill="#fff"/>
+              <g clip-path="url(#leL)"><g id="lpL"><circle cx="124" cy="158" r="6.5" fill="#4a2410"/><circle cx="122" cy="156" r="1.8" fill="#fff" opacity=".8"/></g>
+              <path d="M108 144 H140 V149 Q124 145 108 149Z" fill="#eab084"/></g></g>
+            <g class="blink" style="transform-origin:176px 158px"><ellipse cx="176" cy="158" rx="15" ry="13" fill="#fff"/>
+              <g clip-path="url(#leR)"><g id="lpR"><circle cx="176" cy="158" r="6.5" fill="#4a2410"/><circle cx="174" cy="156" r="1.8" fill="#fff" opacity=".8"/></g>
+              <path d="M160 144 H192 V149 Q176 145 160 149Z" fill="#eab084"/></g></g>
+            <!-- brows, nose, mouth -->
+            <rect x="106" y="131" width="38" height="6" rx="2" fill="#3a1a08" transform="rotate(-6 125 134)"/>
+            <rect x="156" y="131" width="38" height="6" rx="2" fill="#3a1a08" transform="rotate(6 175 134)"/>
+            <path d="M144 190 L156 190 L150 197Z" fill="#e39e72"/>
+            <circle cx="106" cy="196" r="7" fill="#ff5a6a" opacity=".35"/><circle cx="194" cy="196" r="7" fill="#ff5a6a" opacity=".35"/>
+            <clipPath id="lmouth"><path d="M108 202 Q150 256 192 202 Z"/></clipPath>
+            <path d="M108 202 Q150 256 192 202 Z" fill="#3a0a0f"/>
+            <g clip-path="url(#lmouth)"><rect x="104" y="200" width="96" height="11" fill="#fff"/><ellipse cx="150" cy="238" rx="18" ry="10" fill="#ff5a6a"/></g>
+            <path d="M108 202 Q150 256 192 202" fill="none" stroke="#3a0a0f" stroke-width="3" stroke-linecap="round"/>
+            <!-- black cooling glasses -->
+            <path d="M100 152 L92 148 M200 152 L208 148" stroke="#0a0a0a" stroke-width="4" stroke-linecap="round"/>
+            <rect x="143" y="152" width="14" height="4" rx="2" fill="#0a0a0a"/>
+            <rect x="102" y="144" width="44" height="28" rx="9" fill="#0a0a0a" stroke="#2c2c2c" stroke-width="1.5"/>
+            <rect x="154" y="144" width="44" height="28" rx="9" fill="#0a0a0a" stroke="#2c2c2c" stroke-width="1.5"/>
+            <g id="lgL" clip-path="url(#lensL)"><path d="M112 146 L124 146 L112 170 L104 170Z" fill="#fff" opacity=".28"/></g>
+            <g id="lgR" clip-path="url(#lensR)"><path d="M164 146 L176 146 L164 170 L156 170Z" fill="#fff" opacity=".28"/></g>
+          </svg>
+          <!-- layer 3 · hat -->
+          <svg class="layer l-hat" viewBox="0 0 300 300">
+            <defs>
+              <linearGradient id="lhat" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#f3ecb6"/><stop offset=".7" stop-color="#e8dfa0"/><stop offset="1" stop-color="#cfc487"/>
+              </linearGradient>
+              <linearGradient id="lband" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#4a9fd6"/><stop offset="1" stop-color="#2f78a8"/>
+              </linearGradient>
+            </defs>
+            <g class="hatbob">
+              <path d="M98 118 C94 80 116 58 140 60 C148 52 170 54 182 62 C200 72 206 96 204 118 Z" fill="url(#lhat)"/>
+              <path d="M150 62 C158 76 158 92 152 108" fill="none" stroke="#cdbf80" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+              <path d="M97 100 C130 108 178 108 205 100 L204 118 C176 124 124 124 98 118Z" fill="url(#lband)"/>
+              <g transform="rotate(5 150 124)"><rect x="76" y="116" width="150" height="14" rx="7" fill="url(#lhat)"/>
+              <rect x="76" y="124" width="150" height="6" rx="3" fill="rgba(0,0,0,.14)"/></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <!-- =========================================================
+     NAVBAR  ·  floating glass capsule
+     ========================================================= -->
+    <header class="nav" id="nav">
+      <nav class="capsule" aria-label="Primary">
+        <span class="pill" aria-hidden="true"></span>
+        <a href="#home" data-nav="home" aria-current="page">Home</a>
+        <a href="#about" data-nav="about">About</a>
+        <a href="#skills" data-nav="skills">Skills</a>
+        <a href="#projects" data-nav="projects">Projects</a>
+        <a href="#journey" data-nav="journey">Journey</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+    </header>
+    <div class="progress" aria-hidden="true"><i></i></div>
+
+    <!-- =========================================================
+     STAGE  ·  fixed behind the whole page.
+     IMAGE 2 (img/hero.webp, 1024 × 1535) is the ONLY portrait.
+     It is never resized on one axis: the camera only moves and
+     scales the complete image uniformly (see js/main.js).
+     ========================================================= -->
+    <div class="stage" id="stage" aria-hidden="true">
+      <span class="probe" id="vh-probe"></span>
+      <div class="bg bg-a"></div>
+      <div class="bg bg-b"></div>
+      <div class="glow"></div>
+      <div class="frame" id="frame">
+        <img
+          class="portrait"
+          id="portrait"
+          src="img/hero.webp"
+          alt=""
+          width="1024"
+          height="1535"
+          decoding="async"
+          fetchpriority="high"
+          draggable="false"
+        />
+      </div>
+      <div class="scrim scrim-l"></div>
+      <div class="scrim scrim-r"></div>
+      <div class="scrim scrim-b"></div>
+    </div>
+
+    <main id="main">
+      <!-- ======================= HERO ======================= -->
+      <section class="hero" id="home" aria-label="Introduction">
+        <div class="hero-pin">
+          <div class="hero-copy">
+            <p class="hi">Hello, I'm</p>
+            <h1 class="name">SAYED</h1>
+            <p class="role">SEO Analyst</p>
+            <p class="lede">
+              <!-- EDIT -->
+              I'm S. Sayed Maheen, a Frontend Developer and Digital Marketer
+              from Kanyakumari, Tamil Nadu. I build fast websites and help them
+              get found on search.
+            </p>
+            <div class="cta">
+              <a class="btn btn-solid" href="#projects" data-nav="projects"
+                >View projects</a
+              >
+              <a class="btn btn-ghost" href="#contact" data-nav="contact"
+                >Say hello</a
+              >
+            </div>
+          </div>
+
+          <!-- ID card (same IMAGE 2, natural proportions, cropped by the card window) -->
+          <aside class="id-wrap" aria-label="Profile card">
+            <div class="id-swing">
+              <div class="id-card">
+                <span class="id-slot" aria-hidden="true"></span>
+                <div class="id-photo">
+                  <img
+                    src="img/hero.webp"
+                    alt="Portrait of Sayed in a black suit and sunglasses"
+                    width="1024"
+                    height="1535"
+                    decoding="async"
+                  />
+                </div>
+                <div class="id-body">
+                  <dl class="id-rows">
+                    <div>
+                      <dt>Name</dt>
+                      <dd>S. Sayed Maheen</dd>
+                    </div>
+                    <div>
+                      <dt>Based in</dt>
+                      <dd>Kanyakumari</dd>
+                    </div>
+                    <div>
+                      <dt>Focus</dt>
+                      <dd>SEO &amp; Frontend</dd>
+                    </div>
+                    <div>
+                      <dt>Degree</dt>
+                      <dd>B.E. CSE</dd>
+                    </div>
+                  </dl>
+                  <span class="barcode" aria-hidden="true"></span>
+                </div>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Close-up shot: three cards slide in around the portrait -->
+          <article class="card" data-card="0">
+            <h2>Introduction</h2>
+            <p>
+              <!-- EDIT -->
+              Frontend Developer, Digital Marketer and SEO Analyst based in
+              Kanyakumari, Tamil Nadu.
+            </p>
+          </article>
+          <article class="card" data-card="1">
+            <h2>Focus</h2>
+            <p>
+              <!-- EDIT -->
+              Search visibility: technical SEO, on-page optimisation and content
+              that earns its ranking.
+            </p>
+          </article>
+          <article class="card" data-card="2">
+            <h2>Approach</h2>
+            <p>
+              <!-- EDIT -->
+              Research first, build clean, then measure everything and improve.
+            </p>
+          </article>
+
+          <div class="hint" aria-hidden="true"><span>Scroll</span><i></i></div>
+        </div>
+      </section>
+
+      <!-- ======================= ABOUT · content left, portrait right ======================= -->
+      <section
+        class="scene"
+        id="about"
+        data-side="left"
+        aria-labelledby="about-title"
+      >
+        <div class="pane">
+          <p class="label" data-rv>Who I am</p>
+          <h2 class="title" id="about-title"><span>About Sayed</span></h2>
+          <div class="panel" data-rv>
+            <p>
+              <!-- EDIT -->
+              I'm <strong>S. Sayed Maheen</strong>, a Frontend Developer,
+              Digital Marketer and SEO Analyst from Kanyakumari, Tamil Nadu. I
+              enjoy the place where design, code and search meet: building
+              websites that look sharp, load fast and are easy for people and
+              search engines to understand.
+            </p>
+            <p>
+              <!-- EDIT -->
+              My work covers keyword research, on-page and technical SEO,
+              performance tuning and hand-built frontends with HTML, CSS and
+              JavaScript.
+            </p>
+          </div>
+          <div class="panel panel-edu" data-rv>
+            <p class="panel-kicker">Education</p>
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p>Noorul Islam Centre for Higher Education, Thuckalay</p>
+          </div>
+          <ul class="facts" data-rv>
+            <li><span>Location</span>Kanyakumari, Tamil Nadu</li>
+            <li>
+              <span>Roles</span>Frontend Developer · Digital Marketer · SEO
+              Analyst
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ======================= SKILLS · content right, portrait left ======================= -->
+      <section
+        class="scene"
+        id="skills"
+        data-side="right"
+        aria-labelledby="skills-title"
+      >
+        <div class="pane">
+          <p class="label" data-rv>What I do</p>
+          <h2 class="title" id="skills-title"><span>Skills</span></h2>
+          <!-- EDIT: add or remove <li> items to match your real skills -->
+          <div class="skill-grid">
+            <article class="panel skill" data-rv>
+              <h3>SEO</h3>
+              <ul class="chips">
+                <li>Keyword Research</li>
+                <li>On-Page SEO</li>
+                <li>Technical SEO</li>
+                <li>Site Audits</li>
+                <li>Link Building</li>
+                <li>Local SEO</li>
+              </ul>
+            </article>
+            <article class="panel skill" data-rv>
+              <h3>Digital Marketing</h3>
+              <ul class="chips">
+                <li>Content Strategy</li>
+                <li>Social Media Marketing</li>
+                <li>Competitor Research</li>
+                <li>Campaign Planning</li>
+              </ul>
+            </article>
+            <article class="panel skill" data-rv>
+              <h3>Analytics</h3>
+              <ul class="chips">
+                <li>Google Analytics 4</li>
+                <li>Google Search Console</li>
+                <li>Performance Reporting</li>
+                <li>Core Web Vitals</li>
+              </ul>
+            </article>
+            <article class="panel skill" data-rv>
+              <h3>Frontend Development</h3>
+              <ul class="chips">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>GSAP</li>
+                <li>Responsive Design</li>
+              </ul>
+            </article>
+            <article class="panel skill skill-wide" data-rv>
+              <h3>AI &amp; Creative</h3>
+              <ul class="chips">
+                <li>Vibe Coding</li>
+                <li>AI-Assisted Development</li>
+                <li>Prompt Engineering</li>
+                <li>AI Video Generation</li>
+                <li>AI Visuals &amp; Editing</li>
+              </ul>
+            </article>
+            <article class="panel skill skill-wide" data-rv>
+              <h3>Tools</h3>
+              <ul class="chips">
+                <li>SEMrush</li>
+                <li>Ahrefs</li>
+                <li>Screaming Frog</li>
+                <li>PageSpeed Insights</li>
+                <li>Google Tag Manager</li>
+                <li>Google Ads</li>
+                <li>Photoshop</li>
+                <li>Canva</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================= PROJECTS · content left, portrait right ======================= -->
+      <section
+        class="scene scene-projects"
+        id="projects"
+        data-side="left"
+        aria-labelledby="projects-title"
+      >
+        <div class="pane">
+          <p class="label" data-rv>Selected work</p>
+          <h2 class="title" id="projects-title"><span>Projects</span></h2>
+          <!-- EDIT: replace each description with your own. To make a card clickable, wrap its <h3> text in <a href="https://…" target="_blank" rel="noopener">…</a> -->
+          <ol class="projects">
+            <li class="project" data-rv>
+              <span class="p-no">01</span>
+              <div
+                class="p-thumb"
+                role="img"
+                aria-label="Spot Menswear preview"
+              >
+              <img src="img/projects/spotmenswear.webp" alt="Spot Menswear">
+              </div>
+              <h3>Cinematic clothing store</h3>
+              <p>Menswear brand website with a clean product showcase.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">02</span>
+              <div class="p-thumb" role="img" aria-label="Immortal preview">
+                 <img src="img/projects/hypercar.webp" alt="Immortal">
+              </div>
+               <h3>Hypercar</h3>
+              <p>Immersive embedded view of hypercar</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">03</span>
+              <div class="p-thumb" role="img" aria-label="ReturnIt preview">
+              <img src="img/projects/returnit.webp" alt="ReturnIt">
+              </div>
+              <h3>ReturnIt</h3>
+              <p>Simple interface concept for handling product returns.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">04</span>
+              <div class="p-thumb" role="img" aria-label="Vibely AI preview">
+               <img src="img/projects/vibely.webp" alt="Vibely AI">
+              </div>
+              <h3>Vibely AI</h3>
+              <p>Landing page for an AI-powered product.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">05</span>
+              <div
+                class="p-thumb"
+                role="img"
+                aria-label="3D Virtual Fashion Store preview"
+              >
+               <img src="img/projects/sa-consulting.webp" alt="3D Virtual Fashion Store">
+              </div>
+             <h3>SA Consulting</h3>
+              <p>Clean, fast, website build with AI</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">06</span>
+              <div class="p-thumb" role="img" aria-label="Zenvyra9 preview">
+             <img src="img/projects/zenvyra9.webp" alt="Zenvyra9">   
+              </div>
+              <h3>Zenvyra9</h3>
+              <p>Modern brand website with a strong visual identity.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">07</span>
+              <div
+                class="p-thumb"
+                role="img"
+                aria-label="White Field Bakery preview"
+              >
+               <img src="img/projects/whitefieldbakery.webp" alt="White Field Bakery">
+              </div>
+              <h3>White Field Bakery</h3>
+              <p>Warm, local-first website for a bakery.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">08</span>
+              <div
+                class="p-thumb"
+                role="img"
+                aria-label="Goldberry Locks preview"
+              >
+                <img src="img/projects/goldberry.webp" alt="Goldberry Locks"> 
+              </div>
+              <h3>Goldberry Locks</h3>
+              <p>Brand website built for local search visibility.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">09</span>
+              <div
+                class="p-thumb"
+                role="img"
+                aria-label="Pagani Zonda R preview"
+              >
+                <img src="img/projects/pagani.webp" alt="Pagani Zonda R">
+              </div>
+              <h3>Pagani Zonda R</h3>
+              <p>Cinematic showcase page for a hypercar.</p>
+            </li>
+            <li class="project" data-rv>
+              <span class="p-no">10</span>
+              <div class="p-thumb" role="img" aria-label="SERP Shark preview">
+               <img src="img/projects/serpshark.webp" alt="SERP Shark">
+              </div>
+              <h3>SERP Shark</h3>
+              <p>SEO-focused brand and website concept.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ======================= JOURNEY · content right, portrait left ======================= -->
+      <section
+        class="scene"
+        id="journey"
+        data-side="right"
+        aria-labelledby="journey-title"
+      >
+        <div class="pane">
+          <p class="label" data-rv>How I got here</p>
+          <h2 class="title" id="journey-title"><span>Journey</span></h2>
+          <!-- EDIT: adjust the steps and add years if you like -->
+          <ol class="timeline">
+            <li class="step" data-rv>
+              <p class="step-tag">Education</p>
+              <h3>B.E. Computer Science and Engineering</h3>
+              <p>
+                Noorul Islam Centre for Higher Education, Thuckalay. The
+                foundation in programming, the web and problem solving.
+              </p>
+            </li>
+            <li class="step" data-rv>
+              <p class="step-tag">SEO learning</p>
+              <h3>Learning how search works</h3>
+              <p>
+                Keyword research, on-page and technical SEO, site audits and
+                reading data in Search Console and Analytics.
+              </p>
+            </li>
+            <li class="step" data-rv>
+              <p class="step-tag">Practical development</p>
+              <h3>Building real websites</h3>
+              <p>
+                Hand-coded frontends with HTML, CSS, JavaScript and GSAP across
+                brand, store and concept projects.
+              </p>
+            </li>
+            <li class="step" data-rv>
+              <p class="step-tag">Today</p>
+              <h3>SEO Analyst &amp; Frontend Developer</h3>
+              <p>
+                Bringing development and digital marketing together so websites
+                perform as well as they look.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ======================= CONTACT · content left, portrait right ======================= -->
+      <section
+        class="scene scene-contact"
+        id="contact"
+        data-side="left"
+        aria-labelledby="contact-title"
+      >
+        <div class="pane">
+          <p class="label" data-rv>Get in touch</p>
+          <h2 class="title" id="contact-title"><span>Contact</span></h2>
+          <p class="contact-lede" data-rv>
+            Have a website to build or rankings to improve? Send a message and
+            let's talk.
+          </p>
+          <!-- EDIT: replace every href and the visible text with your real details.
+           ICONS: each <img class="ico"> is a placeholder. Put your own icon in img/icons/ with the same file name (or change the src). Square images work best. -->
+          <ul class="links">
+            <li data-rv>
+              <a href="mailto:your-email@example.com"
+                ><img
+                  class="ico"
+                  src="img/icons/email.svg"
+                  alt=""
+                  width="42"
+                  height="42"
+                  loading="lazy"
+                  draggable="false"
+                /><span><b>Email</b><em>your-email@example.com</em></span></a
+              >
+            </li>
+            <li data-rv>
+              <a
+                href="https://wa.me/910000000000"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="ico"
+                  src="img/icons/whatsapp.svg"
+                  alt=""
+                  width="42"
+                  height="42"
+                  loading="lazy"
+                  draggable="false"
+                /><span><b>WhatsApp</b><em>+91 00000 00000</em></span></a
+              >
+            </li>
+            <li data-rv>
+              <a
+                href="https://www.linkedin.com/in/your-username"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="ico"
+                  src="img/icons/linkedin.svg"
+                  alt=""
+                  width="42"
+                  height="42"
+                  loading="lazy"
+                  draggable="false"
+                /><span><b>LinkedIn</b><em>/in/your-username</em></span></a
+              >
+            </li>
+            <li data-rv>
+              <a
+                href="https://github.com/your-username"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="ico"
+                  src="img/icons/github.svg"
+                  alt=""
+                  width="42"
+                  height="42"
+                  loading="lazy"
+                  draggable="false"
+                /><span><b>GitHub</b><em>@your-username</em></span></a
+              >
+            </li>
+            <li data-rv>
+              <a
+                href="https://www.instagram.com/your-username"
+                target="_blank"
+                rel="noopener"
+                ><img
+                  class="ico"
+                  src="img/icons/instagram.svg"
+                  alt=""
+                  width="42"
+                  height="42"
+                  loading="lazy"
+                  draggable="false"
+                /><span><b>Instagram</b><em>@your-username</em></span></a
+              >
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/loader.js"></script>
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
+    <script src="js/vendor/ScrollToPlugin.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
