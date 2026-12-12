@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 84" width="84" height="84">
+  <!-- Email icon. To use your own, replace this file (keep the file name). -->
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff3347"/><stop offset=".6" stop-color="#b4121f"/><stop offset="1" stop-color="#6d0b14"/></linearGradient></defs>
+  <rect x="1" y="1" width="82" height="82" rx="22" fill="url(#g)"/>
+  <rect x="1.5" y="1.5" width="81" height="81" rx="21.5" fill="none" stroke="#fff" stroke-opacity=".22"/>
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="27" width="44" height="31" rx="6"/><path d="M21.5 31l20.5 15 20.5-15"/></g>
+</svg>

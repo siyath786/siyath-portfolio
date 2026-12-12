@@ -1,0 +1,15 @@
+/* SAYED loader – black screen, 3D character watching a circular red progress ring */
+#loader{position:fixed;inset:0;z-index:9999;background:#000;display:flex;align-items:center;justify-content:center;transition:opacity .45s ease,visibility .45s}
+#loader.done{opacity:0;visibility:hidden;pointer-events:none}
+.lscene{position:relative;width:min(40vw,160px);aspect-ratio:1;perspective:900px}
+.stage3d{position:absolute;inset:0;transform-style:preserve-3d;will-change:transform;transition:transform .12s linear}
+.layer{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.l-ring{transform:translateZ(0);filter:drop-shadow(0 0 8px rgba(255,0,0,.65))}
+.l-face{transform:translateZ(26px);filter:drop-shadow(0 8px 8px rgba(0,0,0,.55))}
+.l-hat{transform:translateZ(54px);filter:drop-shadow(0 10px 8px rgba(0,0,0,.6))}
+.floor{position:absolute;left:12%;right:12%;bottom:-14%;height:14%;background:radial-gradient(ellipse at center,rgba(255,0,0,.4),transparent 70%);filter:blur(6px)}
+.hatbob{animation:hatbob 1s ease-in-out infinite}
+@keyframes hatbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.blink{transform-box:view-box;animation:blink 2s infinite}
+@keyframes blink{0%,44%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.1)}}
+html.is-loading,html.is-loading body{overflow:hidden}
